@@ -22,7 +22,7 @@ The sensor continuously reads the water level and sends data to the ESP32.
 
 ## Connection
 
-![Circuit Connections](esp32.jpg)
+![Circuit Connections](esp32.jpeg)
 
 ## Blynk Setup
 
