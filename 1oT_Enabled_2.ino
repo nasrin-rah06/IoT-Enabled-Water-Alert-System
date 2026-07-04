@@ -1,6 +1,6 @@
-#define BLYNK_TEMPLATE_ID "TMPL6jzfu88pK"
+#define BLYNK_TEMPLATE_ID "YOUR_TEMPLATE_ID"
 #define BLYNK_TEMPLATE_NAME "IoT Enabled Water Alert System"
-#define BLYNK_AUTH_TOKEN "LBOHjLs_SUZz9nZMCyJXOlw-ZSszUgBP"
+#define BLYNK_AUTH_TOKEN "YOUR_AUTH_TOKEN"
 
 #include <WiFi.h>
 #include <WiFiClient.h>
