@@ -7,8 +7,8 @@
 #include <BlynkSimpleEsp32.h>
 
 char auth[] = BLYNK_AUTH_TOKEN;
-char ssid[] = "dlink-M921-63f4";
-char pass[] = "qmnhs32548";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PWD";
 
 const int sensorPin = 32;
 const int greenLED = 25;
