@@ -5,7 +5,7 @@ This project implements a Smart Water Alert System using an **ESP32 microcontrol
 
 COMPONENTS USED:
 
-ESP32 Microcontroller, Green, Yellow and Red LEDs, Buzzer, Wires, Breadboard.
+ESP32 Microcontroller, Water Sensor(Arduino Kit), Green, Yellow and Red LEDs, Buzzer, Wires, Breadboard.
 
 DESCRIPTION:
 
