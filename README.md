@@ -36,6 +36,9 @@ The sensor continuously reads the water level and sends data to the ESP32.
 #define BLYNK_TEMPLATE_ID "your_template_id"
 #define BLYNK_TEMPLATE_NAME "your_template_name"
 #define BLYNK_AUTH_TOKEN "your_auth_token"
+
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PWD";
 ```
 
 ## Software Requirements
